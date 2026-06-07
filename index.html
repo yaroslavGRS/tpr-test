@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест з Теорії Прийняття Рішень</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1>Тест з ТПР</h1>
+            <p>Перевірте свої знання з прийняття рішень та системного аналізу</p>
+        </header>
+
+        <main id="quiz-container">
+            <div id="start-screen" class="screen active">
+                <h2>Готові розпочати?</h2>
+                <p>Вас чекають 30 питань. Порядок питань та варіантів відповідей перемішується щоразу.</p>
+                <button id="start-btn" class="primary-btn">Почати тест</button>
+            </div>
+
+            <div id="question-screen" class="screen">
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+                <div class="question-header">
+                    <span id="question-counter">Питання 1 з 30</span>
+                </div>
+                <h2 id="question-text">Завантаження питання...</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Опції додаватимуться через JS -->
+                </div>
+                <button id="next-btn" class="secondary-btn" disabled>Наступне питання</button>
+            </div>
+
+            <div id="result-screen" class="screen">
+                <h2>Тест завершено!</h2>
+                <div class="score-container">
+                    <div class="score-circle">
+                        <span id="score-text">0</span>
+                        <span>з 30</span>
+                    </div>
+                </div>
+                <p id="result-message">Ваш результат</p>
+                <button id="restart-btn" class="primary-btn">Пройти ще раз</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
